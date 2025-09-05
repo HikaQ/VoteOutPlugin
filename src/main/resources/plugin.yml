@@ -1,0 +1,8 @@
+name: VoteOut
+version: '1.0-SNAPSHOT'
+main: Akita.info.voteOut.VoteOut
+api-version: '1.21'
+commands:
+  vote:
+    description: 打开投票菜单
+    usage: /vote
