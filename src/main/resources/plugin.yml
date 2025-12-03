@@ -1,0 +1,21 @@
+name: VoteOut2
+main: HikaQ.info.voteOut2.VoteOut2
+version: 1.0-BETA
+api-version: 1.21
+author: HikaQ
+
+commands:
+  givevoteitem:
+    description: 给玩家投票开启物品（纸）
+    usage: /givevoteitem <player>
+    permission: voteplugin.give
+
+  givevoteclock:
+    description: 给玩家投票开始钟
+    usage: /givevoteclock <player>
+    permission: voteplugin.give
+
+  startvote:
+    description: 管理员手动开始投票倒计时
+    usage: /startvote
+    permission: voteplugin.start
